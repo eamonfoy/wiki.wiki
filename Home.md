@@ -1,1 +1,45 @@
-Welcome to the wiki wiki!
+Useful links
+=====================
+
+######Using regular expressions
+[Quick start guide on using regular expressions](http://www.rexegg.com/regex-quickstart.html)
+
+######Using Spring Framework
+[Spring4 dependency injection annotations](http://jpalace.org/docs/refcard/refcard-2-spring4-dependency-injection-annotations.pdf)  
+[Spring annotation based configuration](http://www.tutorialspoint.com/spring/spring_annotation_based_configuration.htm)  
+[Spring Dependency Injection Example with Annotations and XML Configuration](http://www.journaldev.com/2410/spring-dependency-injection-example-with-annotations-and-xml-configuration)      
+[Lots of good tutorials on using Spring framework](http://www.journaldev.com/2888/spring-framework-tutorial-with-example-projects)   
+[helloworld using spring integration](https://springframework.guru/hello-world-using-spring-integration/)   
+[Spring Tutorials](http://www.mkyong.com/tutorials/spring-tutorials/)    
+[Good tutorial on using Spring integration](http://www.javaworld.com/article/2142107/spring-framework/open-source-java-projects-spring-integration.html)    
+
+######Moving from SVN to GIT
+[SVN to GIT Migration Complete Tutorial](http://www.journaldev.com/10618/svn-to-git-migration-complete-tutorial)   
+
+
+######Tutorials
+[www.journaldev.com](http://www.journaldev.com/)   
+[Java world open source](http://www.javaworld.com/blog/open-source-java-projects/)
+
+###### Design Pattern Tutorials
+[java design patterns example tutorial](http://www.journaldev.com/1827/java-design-patterns-example-tutorial)   
+
+###### Maven
+[Maven Tutorial from tutorialspoint](http://www.tutorialspoint.com/maven/maven_creating_project.htm)   
+
+###### Java Template Engines
+[handlebars](https://github.com/jknack/handlebars.java)   
+[Jade syntax](http://jade-lang.com/reference/includes/)   
+[Jade syntax tutorials](http://blog.inching.org/2014/03/30/jade/)
+[JADE-Bootstrap](http://rajasegar.github.io/JADE-Bootstrap/index.html)
+
+###### Frameworks
++ [pippo](http://www.pippo.ro/) It's an open source (Apache License) micro web framework in Java, with minimal dependencies and a quick learning curve.The goal of this project is to create a micro web framework in Java that should be easy to use and hack.
++ [Ratpack](https://ratpack.io/) is a set of Java libraries for building modern HTTP applications.   
+
+###### CSS style sheets
+[www.free-css.com](http://www.free-css.com/)  
+[css color codes](http://www.quackit.com/css/css_color_codes.cfm)   
+
+######  Working with sharepoint using java
+[consuming sharepoint web services with a java client](http://www.javaworld.com/article/2078906/enterprise-java/java-tip-consuming-sharepoint-web-services-with-a-java-client.html?page=3)
