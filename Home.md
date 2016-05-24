@@ -46,4 +46,4 @@ Useful links
 [consuming sharepoint web services with a java client](http://www.javaworld.com/article/2078906/enterprise-java/java-tip-consuming-sharepoint-web-services-with-a-java-client.html?page=3)
 
 ###### Markdown cvonversion   
-[Markdown-styles](Markdown to static HTML generator and multiple CSS themes for Markdown) Markdown to static HTML generator and multiple CSS themes for Markdown
+[Markdown-styles](Markdown to static HTML generator and multiple CSS themes for Markdown) is a Markdown to static HTML generator and multiple CSS themes for Markdown
