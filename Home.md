@@ -47,3 +47,7 @@ Useful links
 
 ###### Markdown cvonversion   
 [Markdown-styles](Markdown to static HTML generator and multiple CSS themes for Markdown) is a Markdown to static HTML generator and multiple CSS themes for Markdown
+
+###### Maven plugins
+[using markdown syntax in javadoc](https://dzone.com/articles/using-markdown-syntax-javadoc)
+
