@@ -2,16 +2,16 @@ Useful links
 =====================
 
 ######Using regular expressions
-[Quick start guide on using regular expressions](http://www.rexegg.com/regex-quickstart.html)
++ [Quick start guide on using regular expressions](http://www.rexegg.com/regex-quickstart.html)
 
 ######Using Spring Framework
-[Spring4 dependency injection annotations](http://jpalace.org/docs/refcard/refcard-2-spring4-dependency-injection-annotations.pdf)  
-[Spring annotation based configuration](http://www.tutorialspoint.com/spring/spring_annotation_based_configuration.htm)  
-[Spring Dependency Injection Example with Annotations and XML Configuration](http://www.journaldev.com/2410/spring-dependency-injection-example-with-annotations-and-xml-configuration)      
-[Lots of good tutorials on using Spring framework](http://www.journaldev.com/2888/spring-framework-tutorial-with-example-projects)   
-[helloworld using spring integration](https://springframework.guru/hello-world-using-spring-integration/)   
-[Spring Tutorials](http://www.mkyong.com/tutorials/spring-tutorials/)    
-[Good tutorial on using Spring integration](http://www.javaworld.com/article/2142107/spring-framework/open-source-java-projects-spring-integration.html)    
++ [Spring4 dependency injection annotations](http://jpalace.org/docs/refcard/refcard-2-spring4-dependency-injection-annotations.pdf)  
++ [Spring annotation based configuration](http://www.tutorialspoint.com/spring/spring_annotation_based_configuration.htm)  
++ [Spring Dependency Injection Example with Annotations and XML Configuration](http://www.journaldev.com/2410/spring-dependency-injection-example-with-annotations-and-xml-configuration)      
++ [Lots of good tutorials on using Spring framework](http://www.journaldev.com/2888/spring-framework-tutorial-with-example-projects)   
++ [helloworld using spring integration](https://springframework.guru/hello-world-using-spring-integration/)   
++ [Spring Tutorials](http://www.mkyong.com/tutorials/spring-tutorials/)    
++ [Good tutorial on using Spring integration](http://www.javaworld.com/article/2142107/spring-framework/open-source-java-projects-spring-integration.html)    
 
 ######Moving from SVN to GIT
 [SVN to GIT Migration Complete Tutorial](http://www.journaldev.com/10618/svn-to-git-migration-complete-tutorial)   
