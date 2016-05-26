@@ -52,4 +52,5 @@ Useful links
 ###### Maven plugins
 [using markdown syntax in javadoc](https://dzone.com/articles/using-markdown-syntax-javadoc)     
 
-
+###### Pdf rendering engine
+[CSSBox](http://cssbox.sourceforge.net/) is an (X)HTML/CSS rendering engine written in pure Java. Its primary purpose is to provide a complete information about the rendered page suitable for further processing. However, it also allows displaying the rendered document. 
