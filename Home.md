@@ -14,24 +14,24 @@ Useful links
 + [Good tutorial on using Spring integration](http://www.javaworld.com/article/2142107/spring-framework/open-source-java-projects-spring-integration.html)    
 
 ######Moving from SVN to GIT
-[SVN to GIT Migration Complete Tutorial](http://www.journaldev.com/10618/svn-to-git-migration-complete-tutorial)   
++ [SVN to GIT Migration Complete Tutorial](http://www.journaldev.com/10618/svn-to-git-migration-complete-tutorial)   
 
 
 ######Tutorials
-[www.journaldev.com](http://www.journaldev.com/)   
-[Java world open source](http://www.javaworld.com/blog/open-source-java-projects/)
++ [www.journaldev.com](http://www.journaldev.com/)   
++ [Java world open source](http://www.javaworld.com/blog/open-source-java-projects/)
 
 ###### Design Pattern Tutorials
-[java design patterns example tutorial](http://www.journaldev.com/1827/java-design-patterns-example-tutorial)   
++ [java design patterns example tutorial](http://www.journaldev.com/1827/java-design-patterns-example-tutorial)   
 
 ###### Maven
-[Maven Tutorial from tutorialspoint](http://www.tutorialspoint.com/maven/maven_creating_project.htm)   
++ [Maven Tutorial from tutorialspoint](http://www.tutorialspoint.com/maven/maven_creating_project.htm)   
 
 ###### Java Template Engines
-[handlebars](https://github.com/jknack/handlebars.java)   
-[Jade syntax](http://jade-lang.com/reference/includes/)   
-[Jade syntax tutorials](http://blog.inching.org/2014/03/30/jade/)
-[JADE-Bootstrap](http://rajasegar.github.io/JADE-Bootstrap/index.html)
++ [handlebars](https://github.com/jknack/handlebars.java)   
++ [Jade syntax](http://jade-lang.com/reference/includes/)   
++ [Jade syntax tutorials](http://blog.inching.org/2014/03/30/jade/)
++ [JADE-Bootstrap](http://rajasegar.github.io/JADE-Bootstrap/index.html)
 
 ###### Frameworks
 + [pippo](http://www.pippo.ro/) It's an open source (Apache License) micro web framework in Java, with minimal dependencies and a quick learning curve.The goal of this project is to create a micro web framework in Java that should be easy to use and hack.
@@ -39,21 +39,21 @@ Useful links
 + [Jhipster tutorial](https://www.jfokus.se/jfokus16/preso/Hands-on-Lab--JHipster--The-best-way-to-breed-a-new-webapp.pdf)   
 
 ###### CSS style sheets
-[www.free-css.com](http://www.free-css.com/)  
-[css color codes](http://www.quackit.com/css/css_color_codes.cfm)   
++ [www.free-css.com](http://www.free-css.com/)  
++ [css color codes](http://www.quackit.com/css/css_color_codes.cfm)   
 
 ######  Working with sharepoint using java
-[consuming sharepoint web services with a java client](http://www.javaworld.com/article/2078906/enterprise-java/java-tip-consuming-sharepoint-web-services-with-a-java-client.html?page=3)
++ [consuming sharepoint web services with a java client](http://www.javaworld.com/article/2078906/enterprise-java/java-tip-consuming-sharepoint-web-services-with-a-java-client.html?page=3)
 
 ###### Markdown
-[Markdown Style sheets](http://markedstyle.com/styles/github)     
-[Markdown-styles](https://github.com/mixu/markdown-styles) is a Markdown to static HTML generator and multiple CSS themes for Markdown    
++ [Markdown Style sheets](http://markedstyle.com/styles/github)     
++ [Markdown-styles](https://github.com/mixu/markdown-styles) is a Markdown to static HTML generator and multiple CSS themes for Markdown    
 
 ###### Maven plugins
-[using markdown syntax in javadoc](https://dzone.com/articles/using-markdown-syntax-javadoc)     
++ [using markdown syntax in javadoc](https://dzone.com/articles/using-markdown-syntax-javadoc)     
 
 ###### Pdf rendering engine
-[CSSBox](http://cssbox.sourceforge.net/) is an (X)HTML/CSS rendering engine written in pure Java. Its primary purpose is to provide a complete information about the rendered page suitable for further processing. However, it also allows displaying the rendered document.   
-[wkhtmltopdf and wkhtmltoimage ](http://wkhtmltopdf.org/index.html) are open source (LGPLv3) command line tools to render HTML into PDF and various image formats using the Qt WebKit rendering engine. These run entirely "headless" and do not require a display or display service. 
++ [CSSBox](http://cssbox.sourceforge.net/) is an (X)HTML/CSS rendering engine written in pure Java. Its primary purpose is to provide a complete information about the rendered page suitable for further processing. However, it also allows displaying the rendered document.   
++ [wkhtmltopdf and wkhtmltoimage ](http://wkhtmltopdf.org/index.html) are open source (LGPLv3) command line tools to render HTML into PDF and various image formats using the Qt WebKit rendering engine. These run entirely "headless" and do not require a display or display service. 
 
 
