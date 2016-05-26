@@ -53,4 +53,7 @@ Useful links
 [using markdown syntax in javadoc](https://dzone.com/articles/using-markdown-syntax-javadoc)     
 
 ###### Pdf rendering engine
-[CSSBox](http://cssbox.sourceforge.net/) is an (X)HTML/CSS rendering engine written in pure Java. Its primary purpose is to provide a complete information about the rendered page suitable for further processing. However, it also allows displaying the rendered document. 
+[CSSBox](http://cssbox.sourceforge.net/) is an (X)HTML/CSS rendering engine written in pure Java. Its primary purpose is to provide a complete information about the rendered page suitable for further processing. However, it also allows displaying the rendered document.   
+[wkhtmltopdf and wkhtmltoimage ](http://wkhtmltopdf.org/index.html) are open source (LGPLv3) command line tools to render HTML into PDF and various image formats using the Qt WebKit rendering engine. These run entirely "headless" and do not require a display or display service. 
+
+
