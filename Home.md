@@ -54,6 +54,5 @@ Useful links
 
 ###### Pdf rendering engine
 + [CSSBox](http://cssbox.sourceforge.net/) is an (X)HTML/CSS rendering engine written in pure Java. Its primary purpose is to provide a complete information about the rendered page suitable for further processing. However, it also allows displaying the rendered document.   
-+ [wkhtmltopdf and wkhtmltoimage ](http://wkhtmltopdf.org/index.html) are open source (LGPLv3) command line tools to render HTML into PDF and various image formats using the Qt WebKit rendering engine. These run entirely "headless" and do not require a display or display service. 
-
-
++ [wkhtmltopdf and wkhtmltoimage ](http://wkhtmltopdf.org/index.html) are open source (LGPLv3) command line tools to render HTML into PDF and various image formats using the Qt WebKit rendering engine. These run entirely "headless" and do not require a display or display service.   
++ [Java WkHtmlToPdf Wrapper](https://github.com/jhonnymertz/java-wkhtmltopdf-wrapper) is a Java based wrapper for the [wkhtmltopdf](http://wkhtmltopdf.org/index.html) command line tool. As the name implies, it uses WebKit to convert HTML documents to PDFs.
