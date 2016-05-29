@@ -40,7 +40,9 @@ Useful links
 
 ###### CSS style sheets
 + [www.free-css.com](http://www.free-css.com/)  
-+ [css color codes](http://www.quackit.com/css/css_color_codes.cfm)   
++ [css color codes](http://www.quackit.com/css/css_color_codes.cfm)  
++ [Ultimate CSS Gradient Generator](http://www.colorzilla.com/gradient-editor/) - A powerful Photoshop-like CSS gradient editor from ColorZilla.   
+ 
 
 ######  Working with sharepoint using java
 + [consuming sharepoint web services with a java client](http://www.javaworld.com/article/2078906/enterprise-java/java-tip-consuming-sharepoint-web-services-with-a-java-client.html?page=3)
