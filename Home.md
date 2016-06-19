@@ -13,6 +13,7 @@ Useful links
 + [Spring Tutorials](http://www.mkyong.com/tutorials/spring-tutorials/)    
 + [Good tutorial on using Spring integration](http://www.javaworld.com/article/2142107/spring-framework/open-source-java-projects-spring-integration.html)    
 + [Spring Boot as a windows service](http://callistaenterprise.se/blogg/teknik/2015/10/09/spring-boot-app-as-a-windows-service/)
++ [Spring boot reference for version 1.3.5](http://docs.spring.io/spring-boot/docs/1.3.5.RELEASE/reference/htmlsingle/)   
 
 ######Moving from SVN to GIT
 + [SVN to GIT Migration Complete Tutorial](http://www.journaldev.com/10618/svn-to-git-migration-complete-tutorial)   
