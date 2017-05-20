@@ -4,6 +4,10 @@ Useful links
 ### Using regular expressions
 + [Quick start guide on using regular expressions](http://www.rexegg.com/regex-quickstart.html)
 
+### Docker
++ [Docker for java developers](https://zeroturnaround.com/rebellabs/docker-for-java-developers-how-to-sandbox-your-app-in-a-clean-environment/)
++ [Getting started with java Development on Docker](https://blog.giantswarm.io/getting-started-with-java-development-on-docker/)
+
 ### Using Spring Framework
 + [Spring4 dependency injection annotations](http://jpalace.org/docs/refcard/refcard-2-spring4-dependency-injection-annotations.pdf)  
 + [Spring annotation based configuration](http://www.tutorialspoint.com/spring/spring_annotation_based_configuration.htm)  
