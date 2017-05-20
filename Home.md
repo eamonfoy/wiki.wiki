@@ -1,10 +1,10 @@
 Useful links
 =====================
 
-######Using regular expressions
+### Using regular expressions
 + [Quick start guide on using regular expressions](http://www.rexegg.com/regex-quickstart.html)
 
-######Using Spring Framework
+### Using Spring Framework
 + [Spring4 dependency injection annotations](http://jpalace.org/docs/refcard/refcard-2-spring4-dependency-injection-annotations.pdf)  
 + [Spring annotation based configuration](http://www.tutorialspoint.com/spring/spring_annotation_based_configuration.htm)  
 + [Spring Dependency Injection Example with Annotations and XML Configuration](http://www.journaldev.com/2410/spring-dependency-injection-example-with-annotations-and-xml-configuration)      
@@ -15,48 +15,48 @@ Useful links
 + [Spring Boot as a windows service](http://callistaenterprise.se/blogg/teknik/2015/10/09/spring-boot-app-as-a-windows-service/)
 + [Spring boot reference for version 1.3.5](http://docs.spring.io/spring-boot/docs/1.3.5.RELEASE/reference/htmlsingle/)   
 
-######Moving from SVN to GIT
+### Moving from SVN to GIT
 + [SVN to GIT Migration Complete Tutorial](http://www.journaldev.com/10618/svn-to-git-migration-complete-tutorial)   
 
 
-######Tutorials
+### Tutorials
 + [www.journaldev.com](http://www.journaldev.com/)   
 + [Java world open source](http://www.javaworld.com/blog/open-source-java-projects/)
 
-###### Design Pattern Tutorials
+### Design Pattern Tutorials
 + [java design patterns example tutorial](http://www.journaldev.com/1827/java-design-patterns-example-tutorial)   
 
-###### Maven
+### Maven
 + [Maven Tutorial from tutorialspoint](http://www.tutorialspoint.com/maven/maven_creating_project.htm)   
 
-###### Java Template Engines
+### Java Template Engines
 + [handlebars](https://github.com/jknack/handlebars.java)   
 + [Jade syntax](http://jade-lang.com/reference/includes/)   
 + [Jade syntax tutorials](http://blog.inching.org/2014/03/30/jade/)
 + [JADE-Bootstrap](http://rajasegar.github.io/JADE-Bootstrap/index.html)
 
-###### Frameworks
+### Frameworks
 + [pippo](http://www.pippo.ro/) It's an open source (Apache License) micro web framework in Java, with minimal dependencies and a quick learning curve.The goal of this project is to create a micro web framework in Java that should be easy to use and hack.
 + [Ratpack](https://ratpack.io/) is a set of Java libraries for building modern HTTP applications.   
 + [Jhipster tutorial](https://www.jfokus.se/jfokus16/preso/Hands-on-Lab--JHipster--The-best-way-to-breed-a-new-webapp.pdf)   
 
-###### CSS style sheets
+### CSS style sheets
 + [www.free-css.com](http://www.free-css.com/)  
 + [css color codes](http://www.quackit.com/css/css_color_codes.cfm)  
 + [Ultimate CSS Gradient Generator](http://www.colorzilla.com/gradient-editor/) - A powerful Photoshop-like CSS gradient editor from ColorZilla.   
  
 
-######  Working with sharepoint using java
+### Working with sharepoint using java
 + [consuming sharepoint web services with a java client](http://www.javaworld.com/article/2078906/enterprise-java/java-tip-consuming-sharepoint-web-services-with-a-java-client.html?page=3)
 
-###### Markdown
+### Markdown
 + [Markdown Style sheets](http://markedstyle.com/styles/github)     
 + [Markdown-styles](https://github.com/mixu/markdown-styles) is a Markdown to static HTML generator and multiple CSS themes for Markdown    
 
-###### Maven plugins
+### Maven plugins
 + [using markdown syntax in javadoc](https://dzone.com/articles/using-markdown-syntax-javadoc)     
 
-###### Pdf rendering engine
+### Pdf rendering engine
 + [CSSBox](http://cssbox.sourceforge.net/) is an (X)HTML/CSS rendering engine written in pure Java. Its primary purpose is to provide a complete information about the rendered page suitable for further processing. However, it also allows displaying the rendered document.   
 + [wkhtmltopdf and wkhtmltoimage ](http://wkhtmltopdf.org/index.html) are open source (LGPLv3) command line tools to render HTML into PDF and various image formats using the Qt WebKit rendering engine. These run entirely "headless" and do not require a display or display service.   
 + [Java WkHtmlToPdf Wrapper](https://github.com/jhonnymertz/java-wkhtmltopdf-wrapper) is a Java based wrapper for the [wkhtmltopdf](http://wkhtmltopdf.org/index.html) command line tool. As the name implies, it uses WebKit to convert HTML documents to PDFs.
