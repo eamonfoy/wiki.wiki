@@ -10,7 +10,7 @@ Useful links
 + [Build and Deploy a Java Web Application with Docker and Semaphore](https://semaphoreci.com/community/tutorials/build-and-deploy-a-java-web-application-with-docker-and-semaphore)
 
 ### Continuous Integration 
-+[Open source Java projects: Jenkins with Docker, Part 1... Setup a continuous integration process to build and test a Java web app with Jenkins](http://www.javaworld.com/article/3123117/development-tools/open-source-java-projects-jenkins-with-docker-part-1.html)
++ [Open source Java projects: Jenkins with Docker, Part 1... Setup a continuous integration process to build and test a Java web app with Jenkins](http://www.javaworld.com/article/3123117/development-tools/open-source-java-projects-jenkins-with-docker-part-1.html)
 
 
 
