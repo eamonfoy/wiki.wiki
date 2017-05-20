@@ -11,7 +11,11 @@ Useful links
 
 ### Continuous Integration 
 + [Open source Java projects: Jenkins with Docker, Part 1... Setup a continuous integration process to build and test a Java web app with Jenkins](http://www.javaworld.com/article/3123117/development-tools/open-source-java-projects-jenkins-with-docker-part-1.html)
-
++ [Continuous Delivery with Jenkins -- Part 3](https://www.cloudbees.com/blog/continuous-delivery-jenkins-part-3)
++ [Continuous Delivery with Jenkins -- Part 4](https://www.cloudbees.com/blog/continuous-delivery-jenkins-part-4)
++ [Continuous Delivery with Jenkins -- Part 2](https://www.cloudbees.com/blog/continuous-delivery-jenkins-part-2)
++ [Continuous Delivery with Jenkins -- Part 1](https://www.cloudbees.com/blog/continuous-delivery-jenkins-part-1)
++ [How I Do Continuous Delivery with My Personal Jenkins Server](https://www.cloudbees.com/blog/how-i-do-continuous-delivery-my-personal-jenkins-server)
 
 
 ### Using Spring Framework
