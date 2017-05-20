@@ -8,6 +8,13 @@ Useful links
 + [Docker for java developers](https://zeroturnaround.com/rebellabs/docker-for-java-developers-how-to-sandbox-your-app-in-a-clean-environment/)
 + [Getting started with java Development on Docker](https://blog.giantswarm.io/getting-started-with-java-development-on-docker/)
 + [Build and Deploy a Java Web Application with Docker and Semaphore](https://semaphoreci.com/community/tutorials/build-and-deploy-a-java-web-application-with-docker-and-semaphore)
++ [Docker for Java Developers: How to sandbox your app in a clean environment](https://zeroturnaround.com/rebellabs/docker-for-java-developers-how-to-sandbox-your-app-in-a-clean-environment/)
+
+### Maven
++ [A maven plugin for Docker ](https://github.com/spotify/docker-maven-plugin)
+
+### Git cheat Sheet
++ [Git Commands and Best Practices Cheat Sheet](https://zeroturnaround.com/rebellabs/git-commands-and-best-practices-cheat-sheet/)
 
 ### Continuous Integration 
 + [Open source Java projects: Jenkins with Docker, Part 1... Setup a continuous integration process to build and test a Java web app with Jenkins](http://www.javaworld.com/article/3123117/development-tools/open-source-java-projects-jenkins-with-docker-part-1.html)
