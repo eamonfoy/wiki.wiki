@@ -9,6 +9,11 @@ Useful links
 + [Getting started with java Development on Docker](https://blog.giantswarm.io/getting-started-with-java-development-on-docker/)
 + [Build and Deploy a Java Web Application with Docker and Semaphore](https://semaphoreci.com/community/tutorials/build-and-deploy-a-java-web-application-with-docker-and-semaphore)
 
+### Continuous Integration 
++[Open source Java projects: Jenkins with Docker, Part 1... Setup a continuous integration process to build and test a Java web app with Jenkins](http://www.javaworld.com/article/3123117/development-tools/open-source-java-projects-jenkins-with-docker-part-1.html)
+
+
+
 ### Using Spring Framework
 + [Spring4 dependency injection annotations](http://jpalace.org/docs/refcard/refcard-2-spring4-dependency-injection-annotations.pdf)  
 + [Spring annotation based configuration](http://www.tutorialspoint.com/spring/spring_annotation_based_configuration.htm)  
