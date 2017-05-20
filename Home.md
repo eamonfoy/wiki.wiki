@@ -11,6 +11,10 @@ Useful links
 + [Getting started with java Development on Docker](https://blog.giantswarm.io/getting-started-with-java-development-on-docker/)
 + [Build and Deploy a Java Web Application with Docker and Semaphore](https://semaphoreci.com/community/tutorials/build-and-deploy-a-java-web-application-with-docker-and-semaphore)
 + [Docker for Java Developers: How to sandbox your app in a clean environment](https://zeroturnaround.com/rebellabs/docker-for-java-developers-how-to-sandbox-your-app-in-a-clean-environment/)
++ [Docker Commands and Best Practices Cheat Sheet](https://zeroturnaround.com/rebellabs/docker-commands-and-best-practices-cheat-sheet/)
+
+### SQL
++ [SQL Cheat Sheet](https://zeroturnaround.com/rebellabs/sql-cheat-sheet/)
 
 ### Maven
 + [A maven plugin for Docker ](https://github.com/spotify/docker-maven-plugin)
