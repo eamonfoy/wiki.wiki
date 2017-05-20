@@ -1,5 +1,7 @@
 Useful links
 =====================
+### Java 8
++ [Java 8 Best Practices Cheat Sheet](https://zeroturnaround.com/rebellabs/java-8-best-practices-cheat-sheet/)
 
 ### Using regular expressions
 + [Quick start guide on using regular expressions](http://www.rexegg.com/regex-quickstart.html)
