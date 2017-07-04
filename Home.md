@@ -32,6 +32,7 @@ Useful links
 + [Continuous Delivery with Jenkins -- Part 2](https://www.cloudbees.com/blog/continuous-delivery-jenkins-part-2)
 + [Continuous Delivery with Jenkins -- Part 1](https://www.cloudbees.com/blog/continuous-delivery-jenkins-part-1)
 + [How I Do Continuous Delivery with My Personal Jenkins Server](https://www.cloudbees.com/blog/how-i-do-continuous-delivery-my-personal-jenkins-server)
++[Build CD Pipeline With Gitlab + GitLab CI for Spring Cloud Microservices](http://stytex.de/blog/2016/09/22/build-cd-pipeline-with-gitlab-gitlab-ci/)
 
 
 ### Using Spring Framework
