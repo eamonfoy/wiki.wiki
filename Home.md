@@ -12,9 +12,9 @@ Useful links
 + [Build and Deploy a Java Web Application with Docker and Semaphore](https://semaphoreci.com/community/tutorials/build-and-deploy-a-java-web-application-with-docker-and-semaphore)
 + [Docker for Java Developers: How to sandbox your app in a clean environment](https://zeroturnaround.com/rebellabs/docker-for-java-developers-how-to-sandbox-your-app-in-a-clean-environment/)
 + [Docker Commands and Best Practices Cheat Sheet](https://zeroturnaround.com/rebellabs/docker-commands-and-best-practices-cheat-sheet/)
-+ [Guide: Install Docker on Windows 7, 8, and 10 using Docker Toolbox?](https://www.htpcbeginner.com/install-docker-on-windows-7-8-10/)
-+ [Docker windows mounting directories](http://digitaldrummerj.me/docker-windows-mounting-directories/)
-+ [crafting the right docker pipeline](https://codefresh.io/blog/java_docker_pipeline/)
++ [Guide: Install Docker on Windows 7, 8, and 10 using Docker Toolbox?](https://www.htpcbeginner.com/install-docker-on-windows-7-8-10/)   
++ [Docker windows mounting directories](http://digitaldrummerj.me/docker-windows-mounting-directories/)    
++ [crafting the right docker pipeline](https://codefresh.io/blog/java_docker_pipeline/)   
 
 ### SQL
 + [SQL Cheat Sheet](https://zeroturnaround.com/rebellabs/sql-cheat-sheet/)
