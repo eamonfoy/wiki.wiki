@@ -32,8 +32,8 @@ Useful links
 + [Continuous Delivery with Jenkins -- Part 2](https://www.cloudbees.com/blog/continuous-delivery-jenkins-part-2)
 + [Continuous Delivery with Jenkins -- Part 1](https://www.cloudbees.com/blog/continuous-delivery-jenkins-part-1)
 + [How I Do Continuous Delivery with My Personal Jenkins Server](https://www.cloudbees.com/blog/how-i-do-continuous-delivery-my-personal-jenkins-server)
-+[Build CD Pipeline With Gitlab + GitLab CI for Spring Cloud Microservices](http://stytex.de/blog/2016/09/22/build-cd-pipeline-with-gitlab-gitlab-ci/)
-+[Pipeline as code with a Spring Boot application](https://pragmaticintegrator.wordpress.com/2017/03/08/pipeline-as-code-with-a-spring-boot-application/)
++ [Build CD Pipeline With Gitlab + GitLab CI for Spring Cloud Microservices](http://stytex.de/blog/2016/09/22/build-cd-pipeline-with-gitlab-gitlab-ci/)
++ [Pipeline as code with a Spring Boot application](https://pragmaticintegrator.wordpress.com/2017/03/08/pipeline-as-code-with-a-spring-boot-application/)
 
 ### Using Spring Framework
 + [Spring4 dependency injection annotations](http://jpalace.org/docs/refcard/refcard-2-spring4-dependency-injection-annotations.pdf)  
