@@ -1,5 +1,10 @@
 Useful links
 =====================
+
+### Apache Camel
+[example springboot microservice using apache camel and docker](https://github.com/sohrab-/microservice-simple-example)
+
+
 ### Java 8
 + [Java 8 Best Practices Cheat Sheet](https://zeroturnaround.com/rebellabs/java-8-best-practices-cheat-sheet/)
 
