@@ -1,3 +1,5 @@
 The following are the tasks needed to set up a Ubuntu dev machine setup for Angular and dotnet core
 
- + [Install the .NET SDK or the .NET Runtime on Ubuntu](https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu)
+ 1.  [Install the .NET SDK or the .NET Runtime on Ubuntu](https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu)
+ 2.  [Install docker on Ubuntu  Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
+ 3.  [Install MS Code](https://linuxize.com/post/how-to-install-visual-studio-code-on-ubuntu-20-04/)
